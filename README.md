@@ -22,7 +22,7 @@ Tenho interesse em Front-End, Desenvolvimento Web e APIs. Busco constantemente a
 
 - Produzzy (Em desenvolvimento)
 
-Sistema de estoque e reposição criado para solucionar problema real de controle de produtos. Projeto em andamento com as ferramentas: FastAPI, PostgreSQL, Python, React e JavaScript.
+Sistema de estoque e reposição criado para solucionar problema real de controle de produtos. Projeto em andamento com as ferramentas: FastAPI, SQLite, Python, React e JavaScript.
 
 - ATLAS (Em desenvolvimento)
 
