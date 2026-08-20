@@ -9,39 +9,44 @@ Tenho interesse em Front-End, Desenvolvimento Web e APIs. Busco constantemente a
 ## 🚀 Áreas de interesse:
 
 - Desenvolvimento Web
-- Front-End
-- React
-- JavaScript
-- APIs
+- Desenvolvimento Full Stack
+- API REST 
+- React e JavaScript
+- Python e FastAPI
 - Git e GitHub
 - Boas práticas de desenvolvimento
 
 ---
 
-## 📌 Projetos em destaque
+## 📌 Projetos em Desenvolvimento
 
-- StreamPulse:
+- Produzzy (Em desenvolvimento)
 
-Bot para Twitch desenvolvido para automatizar interações no chat e praticar integração com APIs e desenvolvimento de aplicações.
+Sistema de estoque e reposição criado para solucionar problema real de controle de produtos. Projeto em andamento com as ferramentas: FastAPI, PostgreSQL, Python, React e JavaScript.
 
-- Projeto Full Stack:
+- ATLAS
 
-Aplicação web criada para praticar conceitos de front-end, back-end, autenticação e banco de dados.
+Aplicação Full Stack desenvolvida com React e Node.js, utilizando autenticação JWT, rotas protegidas, gerenciamento de projetos e dashboard.
+
+- ATS — DevForge Brasil
+
+Projeto colaborativo de análise de currículos utilizando FastAPI, Python e integração com modelos de IA/LLMs, com foco em análise de habilidades, senioridade e sugestões para candidatos.
 
 ---
 
 ## 📚 Atualmente estudando
 
+- Engenharia de Software
 - React
 - JavaScript
+- Python
+- Node.Js
 - UI/UX Design
 - APIs REST
-- Node.js
 - Banco de Dados
-- AWS
 - Git e GitHub
 
 ## 📫 Contato
 
-- LinkedIn: https://www.linkedin.com/in/lucas-medeiros-98776b2b7/
+- LinkedIn: https://www.linkedin.com/in/lbmedeiros/
 - E-mail: lucasmedbasil@gmail.com
