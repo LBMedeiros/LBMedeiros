@@ -18,19 +18,27 @@ Tenho interesse em Front-End, Desenvolvimento Web e APIs. Busco constantemente a
 
 ---
 
-## 📌 Projetos em Desenvolvimento
+## 📌 Projetos
 
-- Produzzy (Em desenvolvimento)
+### [Produzzy](https://github.com/LBMedeiros/Produzzy) · [🔗 acessar online](https://produzzy.onrender.com)
 
-Sistema de estoque e reposição criado para solucionar problema real de controle de produtos. Projeto em andamento com as ferramentas: FastAPI, SQLite, Python, React e JavaScript.
+SaaS de estoque e reposição em equipe, criado para resolver um problema real de controle de produtos. Workspaces com papéis, quadro de reposição com chat, etiquetas com QR Code e leitor pela câmera, tema escuro e LGPD.
+**Stack:** React · FastAPI · PostgreSQL · Alembic · pytest · GitHub Actions · Render
 
-- ATLAS (Em desenvolvimento)
+### [Atlas](https://github.com/LBMedeiros/Atlas-Finance)
 
-Aplicação Full Stack desenvolvida com React e Node.js, utilizando autenticação JWT, rotas protegidas, gerenciamento de projetos e dashboard.
+Aplicação full-stack de finanças pessoais: receitas, despesas, metas de economia com valor mensal sugerido e dashboard mensal. Autenticação JWT e rotas protegidas.
+**Stack:** React · Node.js · Express · SQLite
 
-- ATS — DevForge Brasil (Em desenvolvimento)
+### [ATS — DevForge Brasil](https://github.com/DevForge-Brasil/ats-docs) (em desenvolvimento)
 
-Projeto colaborativo de análise de currículos utilizando FastAPI, Python e integração com modelos de IA/LLMs, com foco em análise de habilidades, senioridade e sugestões para candidatos.
+Projeto colaborativo de análise de currículos com integração a modelos de IA/LLMs, com foco em análise de habilidades, senioridade e sugestões para candidatos.
+**Stack:** Python · FastAPI · LLMs
+
+### [Twitch Chatbot](https://github.com/LBMedeiros/Twitch_Chatbot)
+
+Bot de chat da Twitch com comandos configuráveis em JSON, cooldown por comando, permissões e mensagens automáticas.
+**Stack:** Node.js · tmi.js
 
 ---
 
