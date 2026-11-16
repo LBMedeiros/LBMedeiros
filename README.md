@@ -51,8 +51,10 @@ Bot de chat da Twitch com comandos configuráveis em JSON, cooldown por comando,
 - Node.Js
 - UI/UX Design
 - APIs REST
+- FastAPI
 - Banco de Dados
 - Git e GitHub
+- CyberSecurity
 
 ## 📫 Contato
 
