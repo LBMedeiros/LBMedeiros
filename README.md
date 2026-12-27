@@ -10,9 +10,10 @@ Estudante de Engenharia de Software e desenvolvedor full stack com **React** e *
 
 ## Projetos
 
-| Produzzy: estoque e reposição | Atlas: finanças pessoais |
-| --- | --- |
-| [![Dashboard do Produzzy com indicadores e itens que precisam de atenção](https://raw.githubusercontent.com/LBMedeiros/Produzzy/main/docs/screenshots/dashboard.png)](https://github.com/LBMedeiros/Produzzy) | [![Dashboard do Atlas com saldo, gastos por categoria e metas](https://raw.githubusercontent.com/LBMedeiros/Atlas-Finance/main/docs/dashboard.png)](https://github.com/LBMedeiros/Atlas-Finance) |
+<p>
+  <a href="https://github.com/LBMedeiros/Produzzy"><img src="https://raw.githubusercontent.com/LBMedeiros/Produzzy/main/docs/screenshots/dashboard.png" alt="Dashboard do Produzzy com indicadores e itens que precisam de atenção" width="49%"></a>
+  <a href="https://github.com/LBMedeiros/Atlas-Finance"><img src="https://raw.githubusercontent.com/LBMedeiros/Atlas-Finance/main/docs/dashboard.png" alt="Dashboard do Atlas com saldo, gastos por categoria e metas" width="49%"></a>
+</p>
 
 ### [Produzzy](https://github.com/LBMedeiros/Produzzy) · [acessar online](https://produzzy.onrender.com)
 
@@ -40,11 +41,12 @@ Bot de chat da Twitch com comandos configuráveis em JSON, tempo de espera por c
 
 ## Tecnologias
 
-| | |
-| --- | --- |
-| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-663399?logo=css&logoColor=white) |
-| **Backend** | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white) |
-| **Banco de dados** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white) |
-| **Ferramentas** | ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white) ![Render](https://img.shields.io/badge/Render-000000?logo=render&logoColor=white) |
+**Frontend**<br>![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-663399?logo=css&logoColor=white)
+
+**Backend**<br>![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white)
+
+**Banco de dados**<br>![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+
+**Ferramentas**<br>![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white) ![Render](https://img.shields.io/badge/Render-000000?logo=render&logoColor=white)
 
 Também tenho interesse em cibersegurança.
