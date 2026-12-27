@@ -1,62 +1,42 @@
 # Olá, eu sou Lucas Medeiros
 
-Atualmente estudo Engenharia de Software e construo projetos para desenvolver minhas habilidades em programação.
+Estudante de Engenharia de Software e desenvolvedor full stack com **React** e **FastAPI**. Criei o [Produzzy](https://github.com/LBMedeiros/Produzzy), um sistema de estoque e reposição que está em produção.
 
-Tenho interesse em Front-End, Desenvolvimento Web e APIs. Busco constantemente aprender novas tecnologias, colaborar com outros desenvolvedores e transformar conhecimento em projetos reais.
+**Busco estágio em desenvolvimento de software.**
 
----
+[LinkedIn](https://www.linkedin.com/in/lbmedeiros/) · [lucasmedbasil@gmail.com](mailto:lucasmedbasil@gmail.com)
 
-## 🚀 Áreas de interesse:
+## Projetos
 
-- Desenvolvimento Web
-- Desenvolvimento Full Stack
-- API REST 
-- React e JavaScript
-- Python e FastAPI
-- Git e GitHub
-- Boas práticas de desenvolvimento
+### [Produzzy](https://github.com/LBMedeiros/Produzzy) · [acessar online](https://produzzy.onrender.com)
 
----
+SaaS de estoque e reposição em equipe, criado para resolver um problema real de controle de produtos. Tem workspaces com níveis de acesso, quadro de reposição com chat e etiquetas com QR Code lidas pela câmera. A API tem testes de integração que rodam a cada pull request.
 
-## 📌 Projetos
-
-### [Produzzy](https://github.com/LBMedeiros/Produzzy) · [🔗 acessar online](https://produzzy.onrender.com)
-
-SaaS de estoque e reposição em equipe, criado para resolver um problema real de controle de produtos. Workspaces com papéis, quadro de reposição com chat, etiquetas com QR Code e leitor pela câmera, tema escuro e LGPD.
-**Stack:** React · FastAPI · PostgreSQL · Alembic · pytest · GitHub Actions · Render
+**Stack:** React · FastAPI · PostgreSQL · pytest · GitHub Actions · Render
 
 ### [Atlas](https://github.com/LBMedeiros/Atlas-Finance)
 
-Aplicação full-stack de finanças pessoais: receitas, despesas, metas de economia com valor mensal sugerido e dashboard mensal. Autenticação JWT e rotas protegidas.
+App de finanças pessoais com receitas, despesas, metas de economia e resumo mensal. Os valores são guardados em centavos inteiros, para não haver erro de arredondamento.
+
 **Stack:** React · Node.js · Express · SQLite
 
 ### [ATS — DevForge Brasil](https://github.com/DevForge-Brasil/ats-docs) (em desenvolvimento)
 
-Projeto colaborativo de análise de currículos com integração a modelos de IA/LLMs, com foco em análise de habilidades, senioridade e sugestões para candidatos.
+Projeto colaborativo de análise de currículos com modelos de IA, com foco em habilidades, senioridade e sugestões para candidatos.
+
 **Stack:** Python · FastAPI · LLMs
 
 ### [Twitch Chatbot](https://github.com/LBMedeiros/Twitch_Chatbot)
 
-Bot de chat da Twitch com comandos configuráveis em JSON, cooldown por comando, permissões e mensagens automáticas.
+Bot de chat da Twitch com comandos configuráveis em JSON, tempo de espera por comando, permissões e mensagens automáticas.
+
 **Stack:** Node.js · tmi.js
 
----
+## Tecnologias
 
-## 📚 Atualmente estudando
+- **Frontend:** React, JavaScript, HTML e CSS
+- **Backend:** Python, FastAPI, Node.js e Express
+- **Banco de dados:** PostgreSQL e SQLite
+- **Ferramentas:** Git, GitHub Actions e Render
 
-- Engenharia de Software
-- React
-- JavaScript
-- Python
-- Node.Js
-- UI/UX Design
-- APIs REST
-- FastAPI
-- Banco de Dados
-- Git e GitHub
-- CyberSecurity
-
-## 📫 Contato
-
-- LinkedIn: https://www.linkedin.com/in/lbmedeiros/
-- E-mail: lucasmedbasil@gmail.com
+Também tenho interesse em cibersegurança.
