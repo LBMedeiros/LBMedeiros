@@ -4,9 +4,15 @@ Estudante de Engenharia de Software e desenvolvedor full stack com **React** e *
 
 **Busco estágio em desenvolvimento de software.**
 
-[LinkedIn](https://www.linkedin.com/in/lbmedeiros/) · [lucasmedbasil@gmail.com](mailto:lucasmedbasil@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/lbmedeiros/)
+[![E-mail](https://img.shields.io/badge/lucasmedbasil%40gmail.com-1F2937?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lucasmedbasil@gmail.com)
+[![Produzzy](https://img.shields.io/badge/Ver_o_Produzzy_online-2563EB?style=for-the-badge)](https://produzzy.onrender.com)
 
 ## Projetos
+
+| Produzzy: estoque e reposição | Atlas: finanças pessoais |
+| --- | --- |
+| [![Dashboard do Produzzy com indicadores e itens que precisam de atenção](https://raw.githubusercontent.com/LBMedeiros/Produzzy/main/docs/screenshots/dashboard.png)](https://github.com/LBMedeiros/Produzzy) | [![Dashboard do Atlas com saldo, gastos por categoria e metas](https://raw.githubusercontent.com/LBMedeiros/Atlas-Finance/main/docs/dashboard.png)](https://github.com/LBMedeiros/Atlas-Finance) |
 
 ### [Produzzy](https://github.com/LBMedeiros/Produzzy) · [acessar online](https://produzzy.onrender.com)
 
@@ -34,9 +40,11 @@ Bot de chat da Twitch com comandos configuráveis em JSON, tempo de espera por c
 
 ## Tecnologias
 
-- **Frontend:** React, JavaScript, HTML e CSS
-- **Backend:** Python, FastAPI, Node.js e Express
-- **Banco de dados:** PostgreSQL e SQLite
-- **Ferramentas:** Git, GitHub Actions e Render
+| | |
+| --- | --- |
+| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-663399?logo=css&logoColor=white) |
+| **Backend** | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white) |
+| **Banco de dados** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white) |
+| **Ferramentas** | ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white) ![Render](https://img.shields.io/badge/Render-000000?logo=render&logoColor=white) |
 
 Também tenho interesse em cibersegurança.
