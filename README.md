@@ -27,7 +27,7 @@ App de finanças pessoais com receitas, despesas, metas de economia e resumo men
 
 **Stack:** React · Node.js · Express · SQLite
 
-### [ATS — DevForge Brasil](https://github.com/DevForge-Brasil/ats-docs) (em desenvolvimento)
+### [ATS — DevForge Brasil](https://github.com/DevForge-Brasil/ats-docs) (Pausado)
 
 Projeto colaborativo de análise de currículos com modelos de IA, com foco em habilidades, senioridade e sugestões para candidatos.
 
