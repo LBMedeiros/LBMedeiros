@@ -21,7 +21,7 @@ SaaS de estoque e reposição em equipe, criado para resolver um problema real d
 
 **Stack:** React · FastAPI · PostgreSQL · pytest · GitHub Actions · Render
 
-### [Atlas](https://github.com/LBMedeiros/Atlas-Finance)
+### [Atlas](https://github.com/LBMedeiros/Atlas-Finance) (em desenvolvimento)
 
 App de finanças pessoais com receitas, despesas, metas de economia e resumo mensal. Os valores são guardados em centavos inteiros, para não haver erro de arredondamento.
 
