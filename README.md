@@ -47,6 +47,6 @@ Bot de chat da Twitch com comandos configuráveis em JSON, tempo de espera por c
 
 **Banco de dados**<br>![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
 
-**Cibersegurança**<br>![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?logo=kalilinux&logoColor=white) ![HackerOne](https://img.shields.io/badge/HackerOne-494649?logo=hackerone&logoColor=white)
+**Cibersegurança (Estudando)**<br>![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?logo=kalilinux&logoColor=white) ![HackerOne](https://img.shields.io/badge/HackerOne-494649?logo=hackerone&logoColor=white)
 
 **Ferramentas**<br>![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white) ![Render](https://img.shields.io/badge/Render-000000?logo=render&logoColor=white)
